@@ -57,7 +57,7 @@ Para usar, por ejemplo, `portafolio.aegisystem.xyz`, como en `algo.aegisystem.xy
 
 ## Archivos
 
-- `index.html`: las 7 hojas, con el texto en español y en inglés (`lang="es"` / `lang="en"`).
+- `index.html`: las 9 hojas, con el texto en español y en inglés (`lang="es"` / `lang="en"`).
 - `assets/css/planos.css`: estilos y tokens del mundo visual.
 - `assets/js/planos.js`: idioma, marcas de zona, hoja actual, trazado de líneas tipo plotter y globos de la tabla de tecnologías.
 - `assets/mat.svg`: tapete de corte del fondo, dibujado a mano en SVG.
